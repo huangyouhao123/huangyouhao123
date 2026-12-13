@@ -25,9 +25,9 @@
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; padding: 30px; margin: 20px 0; color: white;">
   <p style="font-size: 18px; line-height: 1.6;">
-    👨‍💻 I'm a passionate tech explorer<br>
-    🌱 Constantly learning new technologies and challenging myself<br>
-    💡 Love building innovative solutions<br>
+    👨‍💻 I'm a tech explorer<br>
+    🌱 Learning new technologies and challenging myself<br>
+    💡 Building innovative solutions<br>
     🤝 Looking forward to collaborating with like-minded developers<br>
     🎯 Dedicated to creating impactful tech products
   </p>
