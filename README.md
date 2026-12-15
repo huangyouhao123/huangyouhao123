@@ -1,98 +1,24 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/freshfish-terminal.svg" width="960" alt="freshfish: explore, learn, build">
+</p>
 
-# 🌟 Hi, I'm freshfish 🌟
+## About me
 
-## Welcome to my GitHub universe 🌍
+I explore new technologies, challenge myself, and build software that solves real problems. I'm open to collaborating with other developers.
 
-</div>
+<p align="center">
+  <a href="https://github.com/huangyouhao123?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/huangyouhao123?style=flat-square&amp;logo=github&amp;label=followers&amp;color=168d89"></a>
+  <a href="https://github.com/huangyouhao123?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/huangyouhao123?style=flat-square&amp;logo=github&amp;label=stars&amp;color=7952c7"></a>
+</p>
 
-<div align="center">
+## GitHub activity
 
-[![GitHub followers](https://img.shields.io/github/followers/huangyouhao123?style=for-the-badge&logo=github&color=ff6b6b)](https://github.com/huangyouhao123)
-[![GitHub stars](https://img.shields.io/github/stars/huangyouhao123?style=for-the-badge&logo=github&color=4ecdc4)](https://github.com/huangyouhao123)
+<p align="center">
+  <img width="560" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=huangyouhao123&amp;theme=tokyonight&amp;hide_border=true">
+</p>
 
-[![Profile views](https://komarev.com/ghpvc/?username=huangyouhao123&style=for-the-badge&color=96ceb4)](https://github.com/huangyouhao123)
+<p align="center">
+  <img width="960" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=huangyouhao123&amp;theme=tokyo-night&amp;hide_border=true">
+</p>
 
-</div>
-
----
-
-<div align="center">
-
-## 🚀 About Me
-
-</div>
-
-<div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; padding: 30px; margin: 20px 0; color: white;">
-  <p style="font-size: 18px; line-height: 1.6;">
-    👨‍💻 I'm a tech explorer<br>
-    🌱 Learning new technologies and challenging myself<br>
-    💡 Building innovative solutions<br>
-    🤝 Looking forward to collaborating with like-minded developers<br>
-    🎯 Dedicated to creating impactful tech products
-  </p>
-</div>
-
----
-
-<div align="center">
-
-## 📊 GitHub Stats
-
-</div>
-
-
-  
-  <div style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border-radius: 20px; padding: 20px; box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37); border: 1px solid rgba(255, 255, 255, 0.18); width: 100%; max-width: 800px;">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=huangyouhao123&theme=radical" alt="GitHub Streak" style="border-radius: 10px; width: 100%;" />
-  </div>
-</div>
-
----
-
-
-
-## 📈 Activity Graph
-
-</div>
-
-<div style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border-radius: 20px; padding: 20px; margin: 30px 0; box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37); border: 1px solid rgba(255, 255, 255, 0.18);">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=huangyouhao123&theme=radical&hide_border=true" alt="Activity Graph" style="border-radius: 10px; width: 100%;" />
-</div>
-
----
-
-<div align="center">
-
-## 🚀 Featured Projects
-
-</div>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 30px 0;">
-  <div style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); border-radius: 15px; padding: 20px; color: #333; transition: transform 0.3s ease;">
-    <h3 style="text-align: center; margin-bottom: 15px;">🚀 Project One</h3>
-    <p style="margin-bottom: 15px;">An amazing project showcasing my technical skills and innovative thinking.</p>
-    <div style="display: flex; justify-content: center;">
-      <a href="https://github.com/huangyouhao123" style="background: #333; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: bold;">View Project</a>
-    </div>
-  </div>
-  
-  <div style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 15px; padding: 20px; color: white; transition: transform 0.3s ease;">
-    <h3 style="text-align: center; margin-bottom: 15px;">🌟 Project Two</h3>
-    <p style="margin-bottom: 15px;">Another exciting project demonstrating my professional skills and problem-solving abilities.</p>
-    <div style="display: flex; justify-content: center;">
-      <a href="https://github.com/huangyouhao123" style="background: white; color: #333; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: bold;">View Project</a>
-    </div>
-  </div>
-  
-  <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; padding: 20px; color: white; transition: transform 0.3s ease;">
-    <h3 style="text-align: center; margin-bottom: 15px;">🎯 Project Three</h3>
-    <p style="margin-bottom: 15px;">An innovative project showing my passion for technology and pursuit of excellence.</p>
-    <div style="display: flex; justify-content: center;">
-      <a href="https://github.com/huangyouhao123" style="background: white; color: #333; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: bold;">View Project</a>
-    </div>
-  </div>
-</div>
-
----
-
+<p align="center"><a href="https://github.com/huangyouhao123#js-contribution-activity">View contribution activity on GitHub</a></p>
